@@ -22,7 +22,7 @@ Android ৭.০ বা এর পরের ফোন লাগবে।
 
 ফাইল শুধু এই পাতা থেকেই নিন। ফাইলটি আসল কি না কম্পিউটারে মিলিয়ে দেখতে পারেন: নিচের কমান্ডে যে লেখা আসবে, তা রিলিজের পাতায় দেওয়া SHA-256-এর সঙ্গে হুবহু মিলতে হবে। না মিললে ইনস্টল করবেন না।
 
-অ্যাপটি কোন সার্টিফিকেট দিয়ে সাইন করা, তার SHA-256 দফতারলির ওয়েবসাইটে (`https://daftarty.multazimsolutions.com`) দেওয়া থাকবে, এই পাতার বাইরে আলাদা জায়গায় মিলিয়ে দেখার জন্য। `apksigner verify --print-certs` কমান্ডে যে SHA-256 আসে, তা সেটির সঙ্গে মিলতে হবে।
+অ্যাপটি কোন সার্টিফিকেট দিয়ে সাইন করা, তার SHA-256 [দফতারলির ওয়েবসাইটে](https://daftarty.multazimsolutions.com/android-certificate.txt) দেওয়া আছে, এই পাতার বাইরে আলাদা জায়গায় মিলিয়ে দেখার জন্য। `apksigner verify --print-certs` কমান্ডে যে SHA-256 আসে, তা সেটির সঙ্গে মিলতে হবে।
 
 ```sh
 shasum -a 256 daftarly-1.0.0.apk                    # macOS, Linux
@@ -55,7 +55,7 @@ Updates install only inside the app. Daftarly never asks you to remove the app, 
 
 Take the file only from this page. To make sure it is the real one, compare it on a computer: what the command prints must match the SHA-256 on the release's page exactly. If it doesn't, don't install it.
 
-The SHA-256 of the certificate the app is signed with will be on Daftarly's website (`https://daftarty.multazimsolutions.com`), so that you can compare it somewhere other than this page. The SHA-256 that `apksigner verify --print-certs` prints must match it.
+The SHA-256 of the certificate the app is signed with is on [Daftarly's website](https://daftarty.multazimsolutions.com/android-certificate.txt), so that you can compare it somewhere other than this page. The SHA-256 that `apksigner verify --print-certs` prints must match it.
 
 ```sh
 shasum -a 256 daftarly-1.0.0.apk                    # macOS, Linux
